@@ -1,0 +1,1 @@
+# [moved to webpack/docs](http://webpack.github.io/docs/changelog.html)
